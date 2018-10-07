@@ -6,16 +6,20 @@ user@server:~$ sudo apt install openssh-server
 
 Настройка SSH в Ubuntu
 Для обеспечения безопасности ssh-соединения, выполним настройку конфигурационного файла. Конфигурационный файл ssh-сервера расположен /etc/ssh/sshd_config .
+
 user@server:~$ sudo vim /etc/ssh/sshd_config
 
 Резервное копирование файла.
 Перед внесением изменений в конфигурационный файл, сделаем его резервную копию:
+
 user@server:~$ 
 sudo cp /etc/ssh/sshd_config /etc/ssh/sshd_config.defaults
 
 Редактирование конфигурационного файла.
 Для редактирования конфигурационного файла, выполняем команду:
+
 user@server:~$ sudo vi /etc/ssh/sshd_config
+
 Для защиты от ботов желательно изменить порт, на котором работает ssh.
  Найдите в конфигурационном файле строчку Port и замените ее значение на любое число, например, Port 2222:
 
@@ -46,6 +50,7 @@ PubkeyAuthentication yes
 
 Рестарт сервиса ssh
 Перезапускаем службу ssd:
+
 user@server:~$ sudo systemctl restart ssh
 
 Настройка брандмауэра. 
