@@ -1,6 +1,7 @@
 OpenSSH в Ubuntu
 
 Установка OpenSSH-server 
+
 user@server:~$ sudo apt install openssh-server
 
 Настройка SSH в Ubuntu
