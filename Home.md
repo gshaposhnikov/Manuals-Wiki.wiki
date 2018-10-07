@@ -4,447 +4,429 @@
 
 ### Резервное копирование
 
-•	Bacula — кроссплатформенное клиент-серверная программа, позволяющая управлять резервным копированием, восстановлением, и проверкой данных по сети для компьютеров и операционных систем различных типов;
+•	[Bacula](http://www.bacula.org/) — кроссплатформенное клиент-серверная программа, позволяющая управлять резервным копированием, восстановлением, и проверкой данных по сети для компьютеров и операционных систем различных типов;
 
-•	Backuppc — программа для резервного копирования данных с управлением через веб-интерфейс;
+•	[Backuppc ](http://backuppc.sourceforge.net/) — программа для резервного копирования данных с управлением через веб-интерфейс;
 
-•	UrBackup — простая в использовании система резервного копирования;
+•	[UrBackup](http://www.urbackup.org/) — простая в использовании система резервного копирования;
 
 
 
 ### Клонирование
 
-•	Clonezilla — программа, предназначенная для клонирования дисков и отдельных разделов жёсткого диска, а также создания резервных копий и аварийного восстановления системы;
+•	[Clonezilla ](http://clonezilla.org/)— программа, предназначенная для клонирования дисков и отдельных разделов жёсткого диска, а также создания резервных копий и аварийного восстановления системы;
 
-•	Fog — open-source система для клонирования;
+•	[Fog](http://www.fogproject.org/) — open-source система для клонирования;
 
-•	Redo Backup — простой, но эффективный инструмент для резервного копирования и восстановления.
+•	[Redo Backup](http://redobackup.org/) — простой, но эффективный инструмент для резервного копирования и восстановления.
 
 
 
 ### Облачное хранилище
 
-•	nextCloud — форк ownCloud, сетевой доступ к файлам;
+•	[nextCloud](https://nextcloud.com/) — форк ownCloud, сетевой доступ к файлам;
 
-•	ownCloud — предоставляет универсальный доступ к файлам по сети;
+•	[ownCloud](https://owncloud.org/) — предоставляет универсальный доступ к файлам по сети;
 
-•	Swift — высокодоступное распределённое хранилище;
+•	[Swift](http://docs.openstack.org/developer/swift/) — высокодоступное распределённое хранилище;
 
-•	Syncthing — open-source система для зашифрованного распределения данных.
+•	[Syncthing](https://syncthing.net/) — open-source система для зашифрованного распределения данных.
 
 
 
 ### Организация совместной работы
 
-•	Citadel/UX — open-source веб-приложение для организации совместной работы;
+•	[Citadel/UX](http://www.citadel.org/) — open-source веб-приложение для организации совместной работы;
 
-•	ONLYOFFICE Community Edition - open-source сервер для организации совместной работы;
+•	[ONLYOFFICE Community Edition](https://www.onlyoffice.com/ru/download.aspx) - open-source сервер для организации совместной работы;
 
-•	Zimbra —  программный продукт для автоматизации совместной деятельности рабочих групп.
+•	[Zimbra](https://www.zimbra.com/) —  программный продукт для автоматизации совместной деятельности рабочих групп.
 
 
 
 ### База данных управления конфигурации
 
-•	i-doit — open-source база данных IT-документации и управления конфигурацией;
+•	[i-doit](http://www.i-doit.org/) — open-source база данных IT-документации и управления конфигурацией;
 
-•	iTop — настраиваемое ITSM— и CMDB-решение с открытым исходным кодом;
+•	[iTop](https://www.itophub.io/page/about-itop) — настраиваемое ITSM— и CMDB-решение с открытым исходным кодом;
 
 
 
 ### Управление конфигурацией
 
-•	Ansible — система управления конфигурациями, написанная на Python;
+•	[Ansible](https://www.ansible.com/) — система управления конфигурациями, написанная на Python;
 
-•	Puppet — кроссплатформенное клиент-серверное приложение, которое позволяет централизованно управлять конфигурацией операционных систем и программ, установленных на нескольких компьютерах. Написано на Ruby;
+•	[Puppet](http://puppetlabs.com/) — кроссплатформенное клиент-серверное приложение, которое позволяет централизованно управлять конфигурацией операционных систем и программ, установленных на нескольких компьютерах. Написано на Ruby;
 
 
 
 ### Непрерывная интеграция и развёртывание
 
-•	Go — open-source сервер непрерывной поставки;
+•	[Go](https://www.go.cd/) — open-source сервер непрерывной поставки;
 
-•	Jenkins — расширяемый open-source сервер непрерывной интеграции;
+•	[Jenkins](https://jenkins-ci.org/) — расширяемый open-source сервер непрерывной интеграции;
 
 
 
 ### Панели управления
 
-•	Ajenti — панель управления для Linux и BSD;
+•	[Ajenti](http://ajenti.org/) — панель управления для Linux и BSD;
 
-•	Cockpit — менеджер Linux-серверов с веб-интерфейсом;
+•	[Cockpit](http://cockpit-project.org/) — менеджер Linux-серверов с веб-интерфейсом;
 
-•	Froxlor — простая в использовании панель для Linux с поддержкой Nginx и PHP-FPM;
+•	[Froxlor](http://www.froxlor.org/) — простая в использовании панель для Linux с поддержкой Nginx и PHP-FPM;
 
-•	ISPConfig — панель управления хостингом для Linux;
+•	[ISPConfig](http://www.ispconfig.org/) — панель управления хостингом для Linux;
 
-•	Sentora — панель управления для Linux, BSD и Windows, основанная на ZPanel;
+•	[Sentora](http://sentora.org/) — панель управления для Linux, BSD и Windows, основанная на ZPanel;
 
-•	VestaCP — панель управления хостингом для Linux с Nginx;
+•	[VestaCP](https://www.vestacp.com/) — панель управления хостингом для Linux с Nginx;
 
-•	Virtualmin — панель управления для Linux, основанная на Webmin;
+•	[Virtualmin](http://www.virtualmin.com/) — панель управления для Linux, основанная на Webmin;
 
-•	Webmin — панель управления для Linux с веб-интерфейсом.
+•	[Webmin](http://www.webmin.com/) — панель управления для Linux с веб-интерфейсом.
 
 
 
 ### Распределённые файловые системы
 
-•	Ceph — open-source объектная сеть хранения, обеспечивающая как файловый, так и блочный интерфейсы доступа;
+•	[Ceph](http://ceph.com/) — open-source объектная сеть хранения, обеспечивающая как файловый, так и блочный интерфейсы доступа;
 
-•	XtreemFS — отказоустойчивая распределённая файловая система.
+•	[XtreemFS](http://www.xtreemfs.org/) — отказоустойчивая распределённая файловая система.
 
 
 
 ### DNS
 
-•	Bind — открытая и наиболее распространённая реализация DNS-сервера;
+•	[Bind](https://www.isc.org/downloads/bind/) — открытая и наиболее распространённая реализация DNS-сервера;
 
 
 
 ### Редакторы
 
-•	Atom — текстовый редактор от GitHub;
+•	[Atom](https://atom.io/) — текстовый редактор от GitHub;
 
-•	Geany — текстовый редактор, использующий GTK+;
+•	[Geany](https://www.geany.org/) — текстовый редактор, использующий GTK+;
 
-•	Vim — текстовый редактор с широкими возможностями для настройки;
+•	[Vim](https://www.vim.org/) — текстовый редактор с широкими возможностями для настройки;
 
-•	Nano — популярный текстовый редактор, по умолчанию включённый во многие дистрибутивы Linux;
+•	[Nano](http://https/www.nano-editor.org/) — популярный текстовый редактор, по умолчанию включённый во многие дистрибутивы Linux;
 
 
 
 ### Управление IT-активами
 
-•	GLPI — система работы с заявками и инцидентами, а также для инвентаризации компьютерного оборудования;
+•	[GLPI](http://glpi-project.org/) — система работы с заявками и инцидентами, а также для инвентаризации компьютерного оборудования;
 
-•	OCS Inventory NG — позволяет пользователям инвентаризировать IT-активы;
+•	[OCS Inventory NG](http://www.ocsinventory-ng.org/en/) — позволяет пользователям инвентаризировать IT-активы;
 
-•	Snipe IT — система управления активами и лицензиями;
+•	[Snipe IT](http://snipeitapp.com/) — система управления активами и лицензиями;
 
 
 
 ### LDAP
 
-•	389 Directory Server — LDAP-сервер, разработанный Red Hat;
+•	[389 Directory Server](http://port389.org/) — LDAP-сервер, разработанный Red Hat;
 
-•	Apache Directory Server — проект Apache Software Foundation, написанный на Java;
+•	[Apache Directory Server](https://directory.apache.org/) — проект Apache Software Foundation, написанный на Java;
 
-•	OpenLDAP — open-source реализация LDAP;
+•	[OpenLDAP](http://openldap.org/) — open-source реализация LDAP;
 
-•	Apache Directory Studio — LDAP-клиент, основанный на Eclipse.
+•	[Apache Directory Studio](https://directory.apache.org/studio/) — LDAP-клиент, основанный на Eclipse.
 
 
 
 ### Работа с логами
 
-•	Fluentd — open-source система для сбора логов;
+•	[Fluentd](http://www.fluentd.org/) — open-source система для сбора логов;
 
-•	Flume — распределённая система сбора и агрегации логов;
+•	[Flume](https://flume.apache.org/) — распределённая система сбора и агрегации логов;
 
-•	Graylog2 — сервер для анализа событий и логов с возможностями оповещения;
+•	[Graylog2](http://graylog2.org/) — сервер для анализа событий и логов с возможностями оповещения;
 
-•	Kibana — инструмент для визуализации данных;
+•	[Kibana](http://www.elasticsearch.org/overview/kibana/) — инструмент для визуализации данных;
 
-•	Logstash — инструмент для управления событиями и логами;
+•	[Logstash](http://logstash.net/) — инструмент для управления событиями и логами;
 
-•	Octopussy — open-source решение для работы с логами.
+•	[Octopussy](http://www.octopussy.pm/) — open-source решение для работы с логами.
 
 
 
 ### Почтовые серверы
 
-•	Cyrus IMAP/POP3 — open-source почтовый сервер, который предназначен для запуска на закрытых серверах;
+•	[Postfix](http://www.postfix.org/) — open-source агент передачи почты;
 
-•	Postfix — open-source агент передачи почты;
+•	[Mail-in-a-Box](https://mailinabox.email/) — легкоразвёртываемый почтовый сервер;
 
-•	Mail-in-a-Box — легкоразвёртываемый почтовый сервер;
-
-•	iRedMail — open-source почтовый сервер, основанный на Postfix и Dovecot.
+•	[iRedMail](http://www.iredmail.org/) — open-source почтовый сервер, основанный на Postfix и Dovecot.
 
 
 
 ### Обмен сообщениями
 
-•	ejabberd — распределённый и устойчивый к отказам XMPP-сервер, написанный в основном на Erlang;
+•	[ejabberd](https://www.ejabberd.im/) — распределённый и устойчивый к отказам XMPP-сервер, написанный в основном на Erlang;
 
-•	MongooseIM — масштабируемая платформа для мгновенного обмена сообщениями, написанная на Erlang;
+•	[MongooseIM](https://www.erlang-solutions.com/products/mongooseim.html) — масштабируемая платформа для мгновенного обмена сообщениями, написанная на Erlang;
 
-•	Openfire — кроссплатформенный XMPP-сервер, написанный на Java;
+•	[Openfire](https://www.igniterealtime.org/projects/openfire/) — кроссплатформенный XMPP-сервер, написанный на Java;
 
-•	Kaiwa — open-source веб-клиент для XMPP;
+•	[Kaiwa](http://getkaiwa.com/) — open-source веб-клиент для XMPP;
 
-•	Lets-Chat — чат на Node.js с собственным сервером.
+•	[Lets-Chat](https://sdelements.github.io/lets-chat/) — чат на Node.js с собственным сервером.
 
 
 
 ### Мониторинг
 
-•	Zabbix — open-source система мониторинга и отслеживания статусов разнообразных сервисов компьютерной сети, серверов и сетевого оборудования;
+•	[Zabbix](https://www.zabbix.com/) — open-source система мониторинга и отслеживания статусов разнообразных сервисов компьютерной сети, серверов и сетевого оборудования;
 
 
 
 ### Показатели и сбор показателей
 
-•	Packetbeat — захватывает сетевой трафик о отображает его на дашборде Kibana;
+•	[Packetbeat](https://www.elastic.co/products/beats/packetbeat) — захватывает сетевой трафик о отображает его на дашборде Kibana;
 
 
 
 ### Управление конфигурацией сети
 
-•	GestióIP — open-source решение для управления IP-адресами;
+•	[GestióIP](http://www.gestioip.net/) — open-source решение для управления IP-адресами;
 
-•	phpIPAM — open-source инструмент для управления IP-адресами. Имеет интеграцию с PowerDNS;
+•	[phpIPAM](http://phpipam.net/) — open-source инструмент для управления IP-адресами. Имеет интеграцию с PowerDNS;
 
-•	rConfig — open-source инструмент для управления конфигурацией сетевых устройств;
+•	[rConfig](http://www.rconfig.com/) — open-source инструмент для управления конфигурацией сетевых устройств;
 
 
 
 ### Рассылки
 
-•	DadaMail — приложение для рассылок, написанное на Perl;
+•	[DadaMail](http://dadamailproject.com/) — приложение для рассылок, написанное на Perl;
 
 
 
 ### СУБД
 
-•	Firebird — универсальная open-source база данных;
+•	[Firebird](http://www.firebirdsql.org/) — универсальная open-source база данных;
 
-•	MariaDB — форк MySQL, разработанный сообществом;
+•	[MariaDB](https://mariadb.org/) — форк MySQL, разработанный сообществом;
 
-•	MySQL — популярная реляционная СУБД;
+•	[MySQL](https://dev.mysql.com/) — популярная реляционная СУБД;
 
-•	PostgreSQL — ещё одна популярная open-source реляционная база данных;
-
-•	SQLite — библиотека с автономной, безсерверной, транзакционной базой данных.
+•	[PostgreSQL](http://www.postgresql.org/) — ещё одна популярная open-source реляционная база данных;
 
 
 
 ### Безопасность
 
-•	Fail2Ban — сканирует логи и выполняет определённые действия для подозрительных IP-адресов;
+•	[Fail2Ban](https://www.fail2ban.org/wiki/index.php/Main_Page) — сканирует логи и выполняет определённые действия для подозрительных IP-адресов;
 
-•	OSSEC — хостовая система обнаружения вторжений, которая проводит анализ логов, обнаруживает руткиты и многое другое;
+•	[OSSEC](http://ossec.net/) — хостовая система обнаружения вторжений, которая проводит анализ логов, обнаруживает руткиты и многое другое;
 
-•	Snort — open-source система предотвращения и обнаружения вторжений;
+•	[Snort](https://www.snort.org/) — open-source система предотвращения и обнаружения вторжений;
 
 
 
 ### Обнаружение сервисов
 
-•	Consul — инструмент для обнаружения, мониторинга и настройки сервисов;
+•	[Consul](https://www.consul.io/) — инструмент для обнаружения, мониторинга и настройки сервисов;
 
 
 
 ### Контейнеры
 
-•	Bitnami — сервис для автоматической упаковки, развёртывания и поддержки веб-приложений;
+•	[Bitnami](https://bitnami.com/) — сервис для автоматической упаковки, развёртывания и поддержки веб-приложений;
 
-•	Docker — программное обеспечение для автоматизации развёртывания и управления приложениями в среде виртуализации на уровне операционной системы;
+•	[Docker](https://www.docker.com/) — программное обеспечение для автоматизации развёртывания и управления приложениями в среде виртуализации на уровне операционной системы;
 
-•	LXC — система виртуализации на уровне операционной системы для запуска нескольких изолированных экземпляров операционной системы Linux на одном узле;
+•	[LXC](https://linuxcontainers.org/lxc/) — система виртуализации на уровне операционной системы для запуска нескольких изолированных экземпляров операционной системы Linux на одном узле;
 
-•	LXD — менеджер контейнеров;
+•	[LXD](https://linuxcontainers.org/lxd/) — менеджер контейнеров;
 
-•	OpenVZ — реализация технологии виртуализации на уровне операционной системы, которая базируется на ядре Linux;
+•	[OpenVZ](https://openvz.org/) — реализация технологии виртуализации на уровне операционной системы, которая базируется на ядре Linux;
 
-•	Docker Compose — инструмент для определения и запуска многоконтейнерных Docker-приложений;
+•	[Docker Compose](https://docs.docker.com/compose/) — инструмент для определения и запуска многоконтейнерных Docker-приложений;
 
-•	Singularity — контейнеры приложений для Linux.
+•	[Singularity](http://singularity.lbl.gov/) — контейнеры приложений для Linux.
 
 
 
 ### SSH
 
-•	Advanced SSH config — расширяет возможности файла ssh_config;
+•	[Advanced SSH config](https://pypi.python.org/pypi/advanced-ssh-config/) — расширяет возможности файла ssh_config;
 
-•	autossh — автоматически возобновляет ssh-сессию после прерывания сети;
+•	[autossh](http://www.harding.motd.ca/autossh/) — автоматически возобновляет ssh-сессию после прерывания сети;
 
-•	Cluster SSH — контроль над многими окнами xterm с помощью простой консоли;
+•	[Cluster SSH](https://sourceforge.net/projects/clusterssh/) — контроль над многими окнами xterm с помощью простой консоли;
 
-•	DSH — обёртка для выполнения нескольких удалённых shell-команд из одной командной строки;
+•	[DSH](http://www.netfort.gr.jp/~dancer/software/dsh.html.en) — обёртка для выполнения нескольких удалённых shell-команд из одной командной строки;
 
-•	Mosh — мобильный shell;
+•	[Mosh](https://mosh.mit.edu/) — мобильный shell;
 
-•	parallel-ssh — запускайте SSH-команды асинхронно на множестве серверов с минимальной нагрузкой;
+•	[parallel-ssh](https://github.com/ParallelSSH/parallel-ssh) — запускайте SSH-команды асинхронно на множестве серверов с минимальной нагрузкой;
 
-•	pdsh — многопоточный shell-клиент, параллельно выполняющий команды на множестве удалённых хостов;
+•	[pdsh](https://code.google.com/p/pdsh/) — многопоточный shell-клиент, параллельно выполняющий команды на множестве удалённых хостов;
 
-•	SSH Power Tool — выполняйте команды и загружайте файлы на несколько серверов одновременно без использования pre-shared ключей;
+•	[SSH Power Tool](https://code.google.com/p/sshpt/) — выполняйте команды и загружайте файлы на несколько серверов одновременно без использования pre-shared ключей;
 
-•	sshrc — сохраняет ~/.sshrc на локальном компьютере после удалённого подключения;
-
-•	stormssh — инструмент командной строки для управления SSH-соединениями.
+•	[stormssh](https://stormssh.readthedocs.org/) — инструмент командной строки для управления SSH-соединениями.
 
 
 
 ### Статистика
 
-•	AWStats — бесплатный генератор графической статистики;
+•	[AWStats](http://www.awstats.org/) — бесплатный генератор графической статистики;
 
-•	Webalizer — бесплатная программа для анализа логов сервера.
+•	[Webalizer](http://www.webalizer.org/) — бесплатная программа для анализа логов сервера.
 
 
 
 ### Тикет-системы
 
-•	Best Practical - open-source тикет-система на Perl c веб-интерфейсом;
+•	[Best Practical](https://bestpractical.com/) - open-source тикет-система на Perl c веб-интерфейсом;
 
-•	MantisBT — open-source багтрекер с веб-интерфейсом;
+•	[osTicket](http://osticket.com/) — простая тикет-система для техподдержки;
 
-•	osTicket — простая тикет-система для техподдержки;
+•	[OTRS](http://www.otrs.com/) — открытая система обработки заявок;
 
-•	OTRS — открытая система обработки заявок;
-
-•	Redmine — open-source тикет-система, написанная на Ruby;
+•	[Redmine](https://www.redmine.org/) — open-source тикет-система, написанная на Ruby;
 
 
 
 ### Устранение неполадок и диагностика
 
-•	mitmproxy — инструмент на Python для перехвата, просмотра и изменения сетевого трафика;
+•	[mitmproxy](https://mitmproxy.org/) — инструмент на Python для перехвата, просмотра и изменения сетевого трафика;
 
-•	Sysdig — анализируйте контейнеры и оркестраторы в реальном времени или захватывайте активность контейнера для дальнейшего анализа;
+•	[Sysdig](http://www.sysdig.org/) — анализируйте контейнеры и оркестраторы в реальном времени или захватывайте активность контейнера для дальнейшего анализа;
 
-•	Wireshark — популярная программа-анализатор трафика;
+•	[Wireshark](https://www.wireshark.org/) — популярная программа-анализатор трафика;
 
-•	Trinity Rescue Kit — Linux Live CD для восстановления машин на Linux и Windows.
+•	[Trinity Rescue Kit](http://trinityhome.org/) — Linux Live CD для восстановления машин на Linux и Windows.
 
 
 
 ### Управление проектами
 
-•	ChiliProject — форк Redmine;
+•	[ChiliProject](https://www.chiliproject.org/) — форк Redmine;
 
-•	GitBucket — клон GitHub, написанный на Scala;
+•	[GitBucket](https://github.com/takezoe/gitbucket) — клон GitHub, написанный на Scala;
 
-•	GitLab — клон GitHub, написанный на Ruby;
+•	[GitLab](https://www.gitlab.com/) — клон GitHub, написанный на Ruby;
 
-•	Gogs — легковесный Git-сервис, написанный на Go;
+•	[Gogs](https://gogs.io/) — легковесный Git-сервис, написанный на Go;
 
-•	Phabricator — инструмент для просмотра кода, созданный Facebook и используемый WikiMedia, FB, DropBox и 
-другими;
+•	[Redmine](https://www.redmine.org/) — open-source серверное веб-приложение для управления проектами и задачами, написанное на Ruby;
 
-•	Redmine — open-source серверное веб-приложение для управления проектами и задачами, написанное на Ruby;
+•	[Taiga](https://taiga.io/) — open-source инструмент для управления проектами на основе методик Kanban и Scrum;
 
-•	Taiga — open-source инструмент для управления проектами на основе методик Kanban и Scrum;
+•	[The Bug Genie](http://www.thebuggenie.com/) — инструмент на PHP для управления проектами и отслеживания задач;
 
-•	The Bug Genie — инструмент на PHP для управления проектами и отслеживания задач;
-
-•	Trac — средство управления проектами и отслеживания ошибок в программном обеспечении, написанное на Python.
+•	[Trac](http://trac.edgewall.org/) — средство управления проектами и отслеживания ошибок в программном обеспечении, написанное на Python.
 
 
 
 ### Управление версиями
 
-•	Fossil — система управление версиями со встроенной wiki и багтрекером;
+•	[Fossil](https://www.fossil-scm.org/) — система управление версиями со встроенной wiki и багтрекером;
 
-•	Git — распределённая система управления версиями с акцентом на скорость;
+•	[Git](https://git-scm.com/) — распределённая система управления версиями с акцентом на скорость;
 
-•	GNU Bazaar — распределённая система управления версиями, спонсируемая Canonical;
+•	[GNU Bazaar](http://bazaar.canonical.com/) — распределённая система управления версиями, спонсируемая Canonical;
 
-•	Mercurial — кроссплатформенная распределённая система управления версиями, разработанная для эффективной работы с очень большими репозиториями кода;
+•	[Mercurial](http://mercurial.selenic.com/) — кроссплатформенная распределённая система управления версиями, разработанная для эффективной работы с очень большими репозиториями кода;
 
-•	Subversion — open-source централизованная система управления версиями.
+•	[Subversion](https://subversion.apache.org/) — open-source централизованная система управления версиями.
 
 
 
 ### Виртуализация
 
-•	KVM — виртуализация для Linux;
+•	[KVM](http://www.linux-kvm.org/) — виртуализация для Linux;
 
-•	Proxmox VE — open-source платформа для виртуализации;
+•	[Proxmox VE](https://www.proxmox.com/proxmox-ve) — open-source платформа для виртуализации;
 
-•	QEMU — open-source программа для эмуляции аппаратного обеспечения различных платформ и виртуализации;
+•	[QEMU](http://www.qemu.org/) — open-source программа для эмуляции аппаратного обеспечения различных платформ и виртуализации;
 
-•	VirtualBox — виртуализация для Windows, Linux, FreeBSD, macOS, Solaris/OpenSolaris, ReactOS, DOS и других;
+•	[VirtualBox](https://www.virtualbox.org/) — виртуализация для Windows, Linux, FreeBSD, macOS, Solaris/OpenSolaris, ReactOS, DOS и других;
 
-•	Xen — кроссплатформенный гипервизор, распространяемый по лицензии GPL.
+•	[Xen](http://www.xenproject.org/) — кроссплатформенный гипервизор, распространяемый по лицензии GPL.
 
 
 
 ### VPN
 
-•	OpenVPN — применяет специальный протокол безопасности, который использует SSL/TLS для обмена ключами;
+•	[OpenVPN](https://community.openvpn.net/) — применяет специальный протокол безопасности, который использует SSL/TLS для обмена ключами;
 
-•	SoftEther — многопротокольный VPN с расширенными функциями;
+•	[SoftEther](https://www.softether.org/) — многопротокольный VPN с расширенными функциями;
 
 
 
 ### Веб
 
-•	Apache — самый популярный веб-сервер;
+•	[Apache](https://httpd.apache.org/) — самый популярный веб-сервер;
 
-•	Nginx — HTTP-сервер и обратный прокси-сервер, почтовый прокси-сервер, а также TCP/UDP прокси-сервер общего назначения;
+•	[Nginx](https://nginx.org/) — HTTP-сервер и обратный прокси-сервер, почтовый прокси-сервер, а также TCP/UDP прокси-сервер общего назначения;
 
 
 
 ### Вики
 
-•	BookStack — простой вики-движок на PHP, использующий MySQL для хранения данных;
+•	[BookStack](https://www.bookstackapp.com/) — простой вики-движок на PHP, использующий MySQL для хранения данных;
 
-•	DokuWiki — простой, но достаточно мощный вики-движок;
+•	[DokuWiki](https://www.dokuwiki.org/dokuwiki) — простой, но достаточно мощный вики-движок;
 
-•	Gollum — простой вики-движок, построенный на основе Git;
+•	[Gollum](https://github.com/gollum/gollum) — простой вики-движок, построенный на основе Git;
 
-•	ikiwiki — вики-компилятор;
+•	[ikiwiki](https://ikiwiki.info/) — вики-компилятор;
 
-•	MDwiki — вики, полностью написанная на HTML5/JavaScript;
+•	[MediaWiki](https://www.mediawiki.org/wiki/MediaWiki) — движок для вики-проектов, который был написан специально для Википедии;
 
-•	MediaWiki — движок для вики-проектов, который был написан специально для Википедии;
+•	[MoinMoin](https://moinmo.in/) — мощный, простой в использовании и расширяемый вики-движок, написанный на Python;
 
-•	MoinMoin — мощный, простой в использовании и расширяемый вики-движок, написанный на Python;
-
-•	Ōlelo Wiki — вики-движок, построенный на основе Git;
-
-•	TiddlyWiki — вики-движок и вики-концепция, заключающаяся в том, что весь вики-сайт представляет собой одну 
-HTML-страницу, интерактивность которой обеспечивается скриптами.
+•	[TiddlyWiki](http://tiddlywiki.com/) — вики-движок и вики-концепция, заключающаяся в том, что весь вики-сайт представляет собой одну HTML-страницу, интерактивность которой обеспечивается скриптами.
 
 
 
 ### Книги
 
-•	Learn Cisco Network Administration in a Month of Lunches — руководство для сисадминов, которые хотят научиться администрировать коммутаторы и маршрутизаторы Cisco;
+•	[Learn Cisco Network Administration in a Month of Lunches](https://www.manning.com/books/learn-cisco-network-administration-in-a-month-of-lunches) — руководство для сисадминов, которые хотят научиться администрировать коммутаторы и маршрутизаторы Cisco;
 
-•	The Linux Command Line — книга о командной строке Linux;
+•	[The Linux Command Line](http://linuxcommand.org/tlcl.php) — книга о командной строке Linux;
 
-•	The Phoenix Project: A Novel about IT, DevOps, and Helping Your Business Win — книга о том, как DevOps-методики могут решить проблемы в IT-организациях;
+•	[The Phoenix Project: A Novel about IT, DevOps, and Helping Your Business Win](http://itrevolution.com/books/phoenix-project-devops-book/) — книга о том, как DevOps-методики могут решить проблемы в IT-организациях;
 
-•	The Practice of System and Network Administration — в первом и втором изданиях описываются лучшие практики администрирования, вне зависимости от конкретных платформ или технологий;
+•	[The Practice of System and Network Administration](http://everythingsysadmin.com/books.html) — в первом и втором изданиях описываются лучшие практики администрирования, вне зависимости от конкретных платформ или технологий;
 
-•	UNIX and Linux System Administration Handbook — подход к системному администрированию с практической точки зрения;
-
-•	Securing DevOps — книги о безопасности для DevOps, которая рассматривает современные технологии, используемые для защиты веб-приложений и их инфраструктуры.
+•	[UNIX and Linux System Administration Handbook](http://www.admin.com/) — подход к системному администрированию с практической точки зрения;
 
 
 
 ### Рассылки для сисадминов
 
-•	Servers for Hackers — рассылка для программистов, которым нужно администрировать сервер;
+•	[Servers for Hackers](http://serversforhackers.com/) — рассылка для программистов, которым нужно администрировать сервер;
 
-•	DevOpsLinks — сообщество DevOps, сисадминов и разработчиков с еженедельной рассылкой и чатом;
+•	[DevOpsLinks](http://devopslinks.com/) — сообщество DevOps, сисадминов и разработчиков с еженедельной рассылкой и чатом;
 
 
 
 ### Репозитории
 
-•	Dotdeb — репозиторий с обновлёнными Debian-пакетами для LAMP;
+•	[Dotdeb](https://www.dotdeb.org/) — репозиторий с обновлёнными Debian-пакетами для LAMP;
 
-•	ElRepo — репозиторий сообщества для Enterprise Linux (RHEL, Centos и т.д.);
+•	[ElRepo](https://elrepo.org/tiki/tiki-index.php) — репозиторий сообщества для Enterprise Linux (RHEL, Centos и т.д.);
 
-•	EPEL — репозиторий для RHEL и совместимых с ним (CentOS, Scientific Linux);
+•	[EPEL](https://fedoraproject.org/wiki/EPEL) — репозиторий для RHEL и совместимых с ним (CentOS, Scientific Linux);
 
-•	Remi — репозиторий с обновлёнными LAMP-пакетами для RHEL/Centos/Fedora.
+•	[Remi](http://rpms.famillecollet.com/) — репозиторий с обновлёнными LAMP-пакетами для RHEL/Centos/Fedora.
 
-•	Software Collections — предоставляет обновлённые пакеты Ruby, Python, и т.д. для CentOS/Scientific Linux 6.x.
+•	[Software Collections](https://www.softwarecollections.org/) — предоставляет обновлённые пакеты Ruby, Python, и т.д. для CentOS/Scientific Linux 6.x.
 
 
 
 ### Сайты
 
-•	Ops School — исчерпывающая программа, которая расскажет, как стать operations engineer;
+•	[Ops School](http://www.opsschool.org/) — исчерпывающая программа, которая расскажет, как стать operations engineer;
 
-•	Digital Ocean Tutorials — удивительно обширный ресурс провайдера облачных инфраструктур для изучения основ определённых приложений, инструментов и даже системного администрирования.
+•	[Digital Ocean Tutorials](https://www.digitalocean.com/community/tutorials) — удивительно обширный ресурс провайдера облачных инфраструктур для изучения основ определённых приложений, инструментов и даже системного администрирования.
 
 
 
