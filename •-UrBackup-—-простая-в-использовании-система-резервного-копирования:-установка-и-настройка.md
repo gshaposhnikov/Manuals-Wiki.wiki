@@ -27,7 +27,9 @@ ip_адрес_сервера:55414
 
 ### Клиент можно скачать по ссылкам:
 
-[Windows MSI](http://hndl.urbackup.org/Client/2.2.6/UrBackup%20Client%202.2.6%28x64%29.msi)
+[Windows MSI 32 bit](http://hndl.urbackup.org/Client/2.2.6/UrBackup%20Client%202.2.6.exe)
+
+[Windows MSI 64 bit](http://hndl.urbackup.org/Client/2.2.6/UrBackup%20Client%202.2.6%28x64%29.msi)
  
 [MacOS Client](http://hndl.urbackup.org/Client/2.2.6/UrBackup%20Client%20Mac%20OS%20X%202.2.6.pkg)
 
