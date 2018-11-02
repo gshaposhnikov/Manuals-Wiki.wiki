@@ -8,7 +8,7 @@
 
 ОС: Windows, Linux (Ubuntu, CentOS 7). 
 
-Установка на Windows подобные системы. 
+Установка на Linux и Windows подобные системы. 
 1. Сервер на базе Linux (Ubuntu, CentOS 7), Windows (XP, 7, 8, 8.1, 10, Windows 2008 R2 или выше). 
 2. Серый ip адрес (SoftEtherVPN позволяет настроить VPN на сером ip! В качестве примера я возьму 192.168.0.105)
 3. Инсталляционный пакет SoftEther_VPN_Server_and_VPN_Bridge. 
