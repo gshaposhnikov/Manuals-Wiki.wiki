@@ -1,6 +1,6 @@
 Инструкция по настройке сервера SoftEther VPN.
 	
-Скрины сделаны с настроенного рабочего сервера, ip адреса и DNS имя изменены.
+Скрины сделаны с настроенного рабочего сервера, ip адреса и DDNS имя изменены, в примере приведена вымышленная сеть. Но при этом сохранена логика и учтены все аспекты настройки и подключения. Следуйте инструкции, с учетом вашей сети и вашим DDNS именем. В остальном, все настройки будут одинаковыми!    
 
 Исходные данные для установки сервера: 
 
@@ -16,7 +16,7 @@
 Установка на Linux подобные системы, аналогична: скачиваем нужный пакет -  устанавливаем.
 После настройки сервера Linux, можно на любой системе  Windows или MacOS установить пакет, vpn server manager for windows(MacOS) и выполнить настройку сервера указав его ip (192.168.0.105).  
 
-Для установки сервера SoftEther VPN скачайте пакет с официального сайта http://www.softether-download.com/en.aspx ,  
+Для установки сервера SoftEther VPN скачайте пакет с официального сайта http://www.softether-download.com/en.aspx  
 
 •	SoftEther VPN Server and VPN Bridge
 
@@ -32,13 +32,14 @@
 
 •	https://www.softether-download.com/files/softether/v4.25-9656-rtm-2018.01.15-tree/Linux/SoftEther_VPN_Client/64bit_-_Intel_x64_or_AMD64/softether-vpnclient-v4.25-9656-rtm-2018.01.15-linux-x64-64bit.tar.gz
 
-	После скачивания пакета, устанавливаем. Открываем ярлык, SoftEther VPN Server Manager. И видим основное меню программы 
-(ск 1)
+После скачивания пакета, устанавливаем. Открываем ярлык, SoftEther VPN Server Manager. И видим основное меню программы 
+
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/01.png)
 
 При первоначальном открытии в списках будет только localhost, создадим новый хаб. 
 Кнопка New Setting: 
 
-ск 2
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/02.png)
 
 В поле Setting Name: Вводим имя хаба.
 
@@ -52,23 +53,25 @@ OK.
 
 В результате мы получили:
 
-ск 3
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/03.png)
 
 Выбираем вновь созданный Хаб, в примере VPN job и нажимаем кнопку Connect. При необходимости, вводим пароль администратора, введенный ранее при создании Хаба.
 
-ск 4
-
 Создаём несколько пользователей, с помощью которых мы будем подключаться к VPN туннелю. Для этого нажимаем кнопку Manage Virtual Hub.
 
-Ск 5
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/04.png)
+
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/05.png)
 
 Для добавления пользователя нажимаем, Manage Users
 
-ск 6
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/06.png)
 
 Для добавления нового пользователя, кнопка New.
 
-ск 7
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/07.png)
+
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/08.png)
 
 В открывшемся окне заполняем все поля в соответствии со скриншотом.
 
@@ -94,16 +97,17 @@ OK.
 
 В качестве примера мы создадим  Password  Authentication указав пароль. 
 
-Заполняем основные поля, если нужно срок действия в днях и генерируем сертификат. 
+Заполняем основные поля, если нужно срок действия учетной записи и генерируем сертификат. 
 Опционально (по желанию) в секции Individual Сertificate Authentication Settings: Create Certificate
-можно сгенерировать 1. Root Certificate (Self-Signed Certificate). Корневой сертификат (само заверяющий сертификат)
-		    2. Certificate Signed by Other Certificate. Сертификат подписан другим сертификатом
+можно генерировать 
+
+1. Root Certificate (Self-Signed Certificate). Корневой сертификат (само заверяющий сертификат)
+
+2. Certificate Signed by Other Certificate. Сертификат подписан другим сертификатом
 
 OK.
 
-ск 8
-
-ск 9
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/09.png)
 
 Наш пользователь, создан.
 
@@ -117,11 +121,11 @@ OK.
 
 Если в вашей сети настроен DHCP сервер, нажимаем кнопку Local Bridge Setting
 
-Ск 10
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/10.png)
 
 Выполняем настройку в соответствии со скрином
 
-Ск 11 
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/11.png) 
 
 В поле Virtual Hub: выбираем созданный нами ранее Хаб, в примере VPN job.
 
@@ -132,25 +136,25 @@ OK.
 
 Мы создали локальный мост, для подключения клиентов. Нажимаем кнопку Exit.
 
-ск 12
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/12.png)
 
-2 Способ (Если в сети VPN Server нет DHCP сервер.)
+2 Способ (Если в сети VPN Server нет DHCP сервера.)
 
 Этот способ будет полезен при отсутствии в вашей сети DHCP сервера, но при этом он потребует более производительной системы, так как потребляет больше системных ресурсов. 
 
 Если в вашей сети нет DHCP сервера, нажимаем кнопку Manage Virtual Hub.
 
-ск 13 
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/13.png)
 
 В открывшемся окне выбираем Virtual NAT and Virtual DHCP Server (Secure NAT).
 
-ск 14 
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/14.png) 
 
 Для включения SecureNAT, нажимаем кнопку Enable SecureNAT, после чего нажимаем SecureNAT Configuration.
 
-Ск 15
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/15.png)
 
-ск 16
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/16.png)
 
 В нём указываем:
 
@@ -166,11 +170,11 @@ Virtual Host`s Network Interface Settings: ip адрес Vpn сервера.
 
 OK.  
 
-ск 17  
+Следующим этапом, необходимо настроить DDNS Hostname. Это доменное имя будет использоваться клиентами для подключения к сети VPN. На скрине приведено имя которое было присвоено по умолчанию. Для настройки нажимаем Dynamic DNS Setting.
 
-Следующим этапом, необходимо настроить DDNS Hostname. Это доменное имя будет использоваться клиентами для подключения клиентов. На скрине приведено имя которое было присвоено по умолчанию. Для настройки нажимаем Dynamic DNS Setting.  
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/17.png)  
 
-ск 18  
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/18.png) 
 
 Выполните все действия в соответствии с приложенным скрином настройки. 
 
@@ -178,15 +182,15 @@ OK.
 
 В примере имя должно измениться на vpnwork.softether.net
 
-ск 19
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/19.png)
 
 DDNS имя успешно изменено.
 
 Приступаем к настройке Encryption and Network (Шифрование и сеть).
 
-Ск 20
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/20.png)
 
-Ск 21
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/21.png)
 
 В поле Encryption Algorithm Name, указываем алгоритм шифрования.
 
@@ -194,11 +198,11 @@ DDNS имя успешно изменено.
 
 OK.
 
-Cк 22
-
-ск 23
-
 Настройка Ipsec/L2TP Setting (Настройки IPsec подключения клиентов).
+
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/22.png)
+
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/23.png)
 
 Ставим галочку Enable L2TP Server Function (L2TP over Ipsec). Для создания  защищенного vpn соединения для мобильных устройств, ОС Windows, Mac OS и Linux.
 
@@ -210,9 +214,9 @@ OK.
 
 Настройка OpenVPN / MS-SSTP Setting
 
-ск 24
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/24.png)
 
-Ск 25
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/25.png)
 
 В поле UDP Ports to Listen for OpenVPN: введите желаемый порт, или оставьте по умолчанию
 
@@ -222,9 +226,9 @@ OK.
 
 Заключительный этап настройки сервера, это отключение VPN Azure Setting.
 
-Ск 26
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/26.png)
 
-Ск 27
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/27.png)
 
 Настройка сервера завершена!
 
@@ -232,7 +236,7 @@ OK.
 
 Я приведу пример подключения с помощью клиента SoftEther VPN Client Manager, для создания нового подключения выполните: 
 
-ск 28
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/28.png)
 
 Ctrl+N
 
@@ -243,7 +247,7 @@ Add VPN Connection
 или 
 Connect → New VPN Connection Setting.
 
-Ск 29
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/29.png)
 
 Поле Setting Name: Имя клиента.
 
@@ -255,7 +259,7 @@ vpnwork.softether.net
 
 Port Number: 5555 (SE-VPN Port)  Для подключения , используйте этот порт.
 
-Virtual Hub Name: VPN job В этом поле ничего выбирать не нужно! Все хабы появятся автоматически, если вы указали два предыдущих пункта правильно. Просто выберите нужный в нашем примере: VPN job.
+Virtual Hub Name: VPN job Все хабы появятся автоматически, если вы указали два предыдущих пункта правильно. Просто выберите нужный в нашем примере: VPN job.
 
 User name: user
 
@@ -265,7 +269,7 @@ OK
 
 Клиент подключается к VPN серверу, получает ip адрес корпоративной сети.
 
-Ск 30
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/SoftEther%20VPN%20for%20wiki/30.png)
 
 
 
