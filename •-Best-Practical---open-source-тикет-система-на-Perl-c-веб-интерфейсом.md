@@ -26,7 +26,7 @@
 
 В процессе установки пакетов, введите пароль на учетную запись root mysql.
 
-Ск. 1
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/01.png)
 
 4. Оптимизирую размер буфера под работу SQL а именно в файле /etc/mysql/mysql.conf.d/mysqld.cnf добавляю в раздел 
 
@@ -40,7 +40,7 @@
      Fine Tuning
      innodb_buffer_pool_size = 2048M 
 
-Ск. 2
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/02.png)
 
 5. Запускаю мастер настройки безопасности mysql и перезапускаю сервис:
 
@@ -82,7 +82,7 @@ Press y|Y for Yes, any other key for No: n
 
 ##### Satellite system (Система-спутник) → Ok
 
-Ск. 3
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/03.png)
 
 ##### Postfix Configuration →  Ok
 
@@ -90,17 +90,17 @@ Press y|Y for Yes, any other key for No: n
 
 ##### server → Ok (по умолчанию верный)
 
-Ск. 4
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/04.png)
 
 ##### smtp.yandex.ru:587 →  OK 
 
-Ск. 5
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/05.png)
 
 9. Записываю конфигурацию в файл postfix /etc/postfix/main.cf добавляю В секции #TLS parameters (для красоты после smtp_tls_session_cache_database )
 
 ### sudo nano /etc/postfix/main.cf
 
-Ск. 6
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/06.png)
 
      smtp_sasl_auth_enable = yes
      smtp_sasl_password_maps = hash:/etc/postfix/sasl_passwd
@@ -115,15 +115,17 @@ Press y|Y for Yes, any other key for No: n
 
 10. Создаю файл /etc/postfix/sasl_passwd и указываю логин и пароль для аутентификации на внешнем почтовом сервере
 
-### sudo nano /etc/postfix/sasl_passwd 
-
-Ск. 7
-
-     smtp.yandex.ru    test@yandex.ru:password
+#### P.S. Важно !!!!! 
 
 P.S test@yandex.ru:password (test@yandex.ru измените на свой реальный почтовый ящик, password на пароль от него) !!!!!
 
 #### Пример:  it-company@yandex.ru:12345 (на этот ящик будет отправляться вся почта!)  
+
+### sudo nano /etc/postfix/sasl_passwd 
+
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/07.png)
+
+     smtp.yandex.ru    test@yandex.ru:password
 
 Меняю режим доступа к файлу и загружаю информацию в postfix
 
@@ -131,14 +133,13 @@ P.S test@yandex.ru:password (test@yandex.ru измените на свой ре�
 
 ### sudo postmap /etc/postfix/sasl_passwd
 
-
 11. Создаю файл /etc/postfix/generic в котором указываю что для отправки писем с этого сервера используется ящик alert  
 
 P.S вместо test@yandex.ru, реальный ящик 
 
 ### sudo nano /etc/postfix/generic
 
-Ск. 8
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/08.png)
 
 В формате:
 
@@ -230,7 +231,7 @@ P.S. Второй шаг может длиться до получаса
 
 ##### P.S Все зависимости должны быть найдены All dependencies have been found. 
 
-Ск. 9
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/09.png)
 
 Если ошибки остались выполните команду:
 
@@ -250,7 +251,7 @@ P.S. Второй шаг может длиться до получаса
 
 ### sudo nano /etc/apache2/sites-available/000-default.conf 
 
-Ск.10
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/10.png)
 
 Дописываю в файл /etc/apache2/sites-available/000-default.conf
 
@@ -273,7 +274,7 @@ P.S. Второй шаг может длиться до получаса
 
 26. Записываю конфигурацию в файл /opt/rt4/etc/RT_SiteConfig.pm (язык, имя сайта, адрес и имя для обращения и т.д.) и перезапускаю apahe:
 
-Ск. 11
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/11.png)
 
 #### P.S. Важно !!!!! 
 
@@ -304,9 +305,9 @@ P.S. Второй шаг может длиться до получаса
 
 ##### и попадаем в Дашборд Best PRACTICAL.
 
-Ск.12
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/12.png)
 
-Ск.13
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/13.png)
 
                                                Если у вас нет домена 
 
@@ -314,15 +315,15 @@ P.S. Второй шаг может длиться до получаса
 
 •	Root - настройки → персональные данные → пароль (меняем пароль root)
 
-Ск.14
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/14.png)
 
 •	Администратор → утилиты → оформление (меняем лого и можем сменить цвета).
 
-Ск.15
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/15.png)
 
 •	Администратор → общие → обзор RT (меняем внешний вид главной страницы).
 
-Ск.13
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/13.png)
 
 •	Администратор → общие →  шаблоны (можно перевести на русский язык текст в шаблонах).
 
@@ -330,20 +331,22 @@ P.S. Второй шаг может длиться до получаса
 
 •	Администратор →  пользователи →  создать (указываем имя, email, и пароль)
 
-Ск.16
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/16.png)
 
 •	Администратор →  Группы →  Создать (Создаю группы пользователей.)
 
-Ск.17
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/17.png)
 
 •	Администратор →  Очереди →  Создать (Создаю все очереди.) +
 
 •	Наименование очереди: Проблемы с программным обеспечением
 					 Замена картриджей
 					 и т.д
-Ск.18
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/18.png)
 
-Ск.19
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/19.png)
+
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/20.png)
 
 •	Описание: если нужно.
 
@@ -363,7 +366,7 @@ P.S. Второй шаг может длиться до получаса
 
 •	Общие права (Отмечаем всё)
 
-Ск.21
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/21.png)
 
 •	Добавлять себя как Автора заявки 
 
@@ -385,7 +388,7 @@ P.S. Второй шаг может длиться до получаса
 
 #### На вкладке Права для исполнителей.
 
-Ск.22
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/22.png)
 
 •	Быть ответственным за заявки 
 
@@ -399,7 +402,20 @@ P.S. Второй шаг может длиться до получаса
 
 ##### Сохраните изменения.
 
-Ск.23-29
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/23.png)
+
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/24.png)
+
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/25.png)
+
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/26.png)
+
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/27.png)
+
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/28.png)
+
+![](https://github.com/gshaposhnikov/Manuals-Wiki/blob/master/Bestpractical%20for%20wiki/29.png)
+
 
       Для настройки связки rt с доменом (исходный вариант Кирилла Семаева, ссылка на источник приведена в конце мануала.)
 
